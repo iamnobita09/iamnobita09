@@ -43,11 +43,18 @@
 
 ⸻
 
-<h2 align="center">📊 𝐆𝐈𝐓𝐇𝐔𝐁 𝐀𝐍𝐀𝐋𝐘𝐓𝐈𝐂𝐒</h2>
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
+
 <div align="center">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=iamnobita09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC13FE&icon_color=BC13FE&text_color=FFFFFF"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnobita09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC13FE&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=iamnobita09&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC13FE&icon_color=BC13FE&text_color=FFFFFF"/>
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iamnobita09&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=BC13FE&text_color=FFFFFF"/>
+
+<br/><br/>
+
 <img width="90%" src="https://streak-stats.demolab.com?user=iamnobita09&theme=tokyonight&hide_border=true&background=0D1117&ring=BC13FE&fire=FF00FF&currStreakLabel=BC13FE"/>
+
 </div>
 
 ⸻
